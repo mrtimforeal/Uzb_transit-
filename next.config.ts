@@ -21,7 +21,10 @@ const nextConfig: NextConfig = {
     },
   },
   images: {
-    formats: ["image/avif", "image/webp"],
+    // Photos in public/ are already resized and compressed by scripts/import-photos.mjs,
+    // so they are served as-is. On-the-fly re-encoding stalled on small hosting
+    // instances (requests hung with no response and photos never appeared).
+    unoptimized: true,
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
