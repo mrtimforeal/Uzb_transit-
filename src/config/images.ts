@@ -67,7 +67,7 @@ export const work = {
     en: "Sealed moving boxes, stacked",
     ru: "Закрытые коробки для переезда",
   }),
-  wardrobeAssembled: w("wardrobe-assembled", 590, 1280, {
+  wardrobeAssembled: w("wardrobe-mirrored", 960, 1280, {
     pt: "Roupeiro montado no novo espaço",
     en: "Wardrobe reassembled in the new home",
     ru: "Шкаф собран на новом месте",
@@ -117,6 +117,11 @@ export const work = {
     en: "Kitchen unit assembled after delivery",
     ru: "Кухонный модуль собран после доставки",
   }, "50% 60%"),
+  truckFurniturePanels: w("truck-furniture-panels", 590, 1215, {
+    pt: "Móveis desmontados e poltrona arrumados no camião",
+    en: "Dismantled furniture and an armchair loaded in the truck",
+    ru: "Разобранная мебель и кресло загружены в кузов",
+  }, "50% 55%"),
 } satisfies Record<string, WorkPhoto>;
 
 export type WorkKey = keyof typeof work;
@@ -137,7 +142,7 @@ export type ImageKey = keyof typeof images;
 
 /** Photo sets for the "our work" galleries. */
 export const galleries = {
-  home: ["truckLoaded", "cabinetAssembled", "boxesLabelled", "rubbleBags", "furnitureStorage", "wardrobeSuitcases", "roomCleared", "onTheRoad"],
+  home: ["truckFurniturePanels", "truckLoaded", "cabinetAssembled", "boxesLabelled", "rubbleBags", "furnitureStorage", "wardrobeSuitcases", "roomCleared", "onTheRoad"],
   residential: ["roomDismantled", "wardrobeSuitcases", "roomCleared"],
   office: ["boxesStacked", "boxesLabelled", "furnitureStorage"],
   deliveries: ["truckLoaded", "cabinetAssembled", "wardrobeAssembled"],
