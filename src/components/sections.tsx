@@ -170,7 +170,7 @@ export function CtaBand({ locale, common, title, text, label, anchor, source }: 
   );
 }
 
-/** Form section with a short "what happens next" aside. */
+/** Form section with a WhatsApp shortcut beside it. */
 export function QuoteSection({
   locale,
   dict,
@@ -198,16 +198,7 @@ export function QuoteSection({
         <div>
           <SectionHeading eyebrow={eyebrow} title={title} lead={lead} as={headingAs} />
           <div className="mt-10 hidden lg:block">
-            <p className="font-display text-lg font-bold">{dict.quote.asideTitle}</p>
-            <ol className="mt-5 grid gap-5">
-              {dict.quote.asideSteps.map((s, i) => (
-                <li key={s} className="flex gap-4">
-                  <span className="flex size-8 shrink-0 items-center justify-center bg-navy-900 text-sm font-bold text-white">{i + 1}</span>
-                  <span className="pt-1 leading-relaxed text-muted">{s}</span>
-                </li>
-              ))}
-            </ol>
-            <div className="mt-10 border-t border-line pt-6">
+            <div className="border-t border-line pt-6">
               <p className="text-sm text-muted">{dict.quote.asideWhatsapp}</p>
               <ContactLink kind="whatsapp" locale={locale} source="quote_aside" message={dict.common.whatsappMessage} className="btn-whatsapp mt-3">
                 <WhatsAppIcon /> {dict.common.cta.whatsapp}

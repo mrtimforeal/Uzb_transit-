@@ -63,13 +63,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
         <Footer locale={lang} dict={dict} />
         <StickyContact
           locale={lang}
-          labels={{
-            quote: c.cta.quoteShort,
-            whatsappShort: c.cta.whatsappShort,
-            callShort: c.cta.callShort,
-            floating: c.whatsappFloatingLabel,
-            message: c.whatsappMessage,
-          }}
+          labels={{ quote: c.cta.quoteShort, callShort: c.cta.callShort }}
         />
         <ConsentBanner labels={c.consent} privacyHref={href(lang, "privacy")} />
         <TrackingScripts />

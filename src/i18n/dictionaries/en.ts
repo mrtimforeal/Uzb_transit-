@@ -25,7 +25,6 @@ export const en: Dictionary = {
       directions: "Get directions",
     },
     whatsappMessage: "Hello UZBETRANSIT, I would like to request a quote.",
-    whatsappFloatingLabel: "Chat with us on WhatsApp",
     breadcrumbHome: "Home",
     gallery: {
       eyebrow: "Our work",
@@ -134,7 +133,6 @@ export const en: Dictionary = {
     servicesSection: {
       eyebrow: "Services",
       title: "Our transport services",
-      lead: "Four service areas, one accountable team from first contact to final delivery.",
     },
     why: {
       eyebrow: "Why UZBETRANSIT",
@@ -147,16 +145,6 @@ export const en: Dictionary = {
         { title: "One point of contact", text: "Talk to us directly by phone or WhatsApp, from request to completion." },
       ],
     },
-    process: {
-      eyebrow: "How it works",
-      title: "From request to completed job in four steps",
-      steps: [
-        { title: "Send your request", text: "Fill in the form or reach us on WhatsApp or by phone." },
-        { title: "Receive your quote", text: "We review the details, with photos if needed, and send our proposal." },
-        { title: "Book the date", text: "Together we choose the day and time that suit you best." },
-        { title: "Job done", text: "Our team takes care of loading, transport and unloading." },
-      ],
-    },
     areas: {
       eyebrow: "Service areas",
       title: "Serving Lisbon and the surrounding area",
@@ -166,8 +154,8 @@ export const en: Dictionary = {
     },
     b2b: {
       eyebrow: "For businesses",
-      title: "Delivery partnerships for stores and suppliers",
-      text: "Furniture, home furnishing and construction material stores can count on us for regular deliveries to their customers.",
+      title: "Partnerships with stores and construction companies",
+      text: "Delivery and collection of materials, and rubble removal.",
       cta: "Become a partner",
     },
     formSection: {
@@ -446,12 +434,6 @@ export const en: Dictionary = {
     eyebrow: "Quotation",
     h1: "Request a quote",
     lead: "Fill in the form with the details of the job. The more information you give us, the more accurate the quote.",
-    asideTitle: "What happens next",
-    asideSteps: [
-      "We review your request and contact you if we need any clarification.",
-      "We send you the quote by email, phone or WhatsApp.",
-      "Once you confirm, we schedule the job.",
-    ],
     asideWhatsapp: "Prefer to send photos via WhatsApp?",
   },
 

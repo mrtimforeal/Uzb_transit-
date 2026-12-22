@@ -27,7 +27,6 @@ export const pt = {
       directions: "Obter direções",
     },
     whatsappMessage: "Olá UZBETRANSIT, gostaria de pedir um orçamento.",
-    whatsappFloatingLabel: "Fale connosco no WhatsApp",
     breadcrumbHome: "Início",
     gallery: {
       eyebrow: "O nosso trabalho",
@@ -136,7 +135,6 @@ export const pt = {
     servicesSection: {
       eyebrow: "Serviços",
       title: "Os nossos serviços de transporte",
-      lead: "Quatro áreas de serviço, uma só equipa responsável do primeiro contacto à entrega final.",
     },
     why: {
       eyebrow: "Porquê a UZBETRANSIT",
@@ -149,16 +147,6 @@ export const pt = {
         { title: "Um único contacto", text: "Fala diretamente connosco por telefone ou WhatsApp, do pedido à conclusão." },
       ],
     },
-    process: {
-      eyebrow: "Como funciona",
-      title: "Do pedido ao serviço concluído em quatro passos",
-      steps: [
-        { title: "Envie o seu pedido", text: "Preencha o formulário ou fale connosco por WhatsApp ou telefone." },
-        { title: "Receba o orçamento", text: "Avaliamos os detalhes, se necessário com fotografias, e enviamos a proposta." },
-        { title: "Agende a data", text: "Escolhemos em conjunto o dia e a hora que melhor lhe convêm." },
-        { title: "Serviço realizado", text: "A nossa equipa trata da carga, do transporte e da descarga." },
-      ],
-    },
     areas: {
       eyebrow: "Zonas de atendimento",
       title: "Atendimento em Lisboa e arredores",
@@ -168,8 +156,8 @@ export const pt = {
     },
     b2b: {
       eyebrow: "Para empresas",
-      title: "Parcerias de entregas para lojas e fornecedores",
-      text: "Lojas de móveis, de decoração e de materiais de construção podem contar connosco para entregas regulares aos seus clientes.",
+      title: "Parcerias com lojas e empresas de construção",
+      text: "Entrega e recolha de materiais e recolha de entulho.",
       cta: "Estabelecer parceria",
     },
     formSection: {
@@ -448,12 +436,6 @@ export const pt = {
     eyebrow: "Orçamento",
     h1: "Pedir orçamento",
     lead: "Preencha o formulário com os detalhes do serviço. Quanto mais informação nos der, mais rigoroso será o orçamento.",
-    asideTitle: "O que acontece a seguir",
-    asideSteps: [
-      "Analisamos o seu pedido e, se necessário, contactamo-lo para esclarecer detalhes.",
-      "Enviamos-lhe o orçamento por email, telefone ou WhatsApp.",
-      "Após a sua confirmação, agendamos o serviço.",
-    ],
     asideWhatsapp: "Prefere enviar fotografias por WhatsApp?",
   },
 

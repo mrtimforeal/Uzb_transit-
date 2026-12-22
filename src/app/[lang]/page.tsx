@@ -105,12 +105,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
 
       {/* SERVICES */}
       <Section tone="mist">
-        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading eyebrow={h.servicesSection.eyebrow} title={h.servicesSection.title} lead={h.servicesSection.lead} />
-          <ContactLink kind="quote" locale={lang} source="services_section" className="btn-primary shrink-0">
-            {c.cta.quote}
-          </ContactLink>
-        </div>
+        <SectionHeading eyebrow={h.servicesSection.eyebrow} title={h.servicesSection.title} />
         <div className="mt-12">
           <ServiceGrid locale={lang} dict={dict} />
         </div>
@@ -137,17 +132,11 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </Section>
 
-      {/* PROCESS */}
+      {/* OUR WORK */}
       <Section>
-        <SectionHeading eyebrow={h.process.eyebrow} title={h.process.title} />
-        <div className="mt-14">
-          <FeatureList items={h.process.steps} columns={4} numbered />
-        </div>
-        <div className="mt-24 border-t border-line pt-16">
-          <SectionHeading eyebrow={c.gallery.eyebrow} title={c.gallery.title} lead={c.gallery.lead} />
-          <div className="mt-10">
-            <WorkGallery locale={lang} labels={c.gallery} photos={galleries.home} />
-          </div>
+        <SectionHeading eyebrow={c.gallery.eyebrow} title={c.gallery.title} lead={c.gallery.lead} />
+        <div className="mt-10">
+          <WorkGallery locale={lang} labels={c.gallery} photos={galleries.home} />
         </div>
       </Section>
 
