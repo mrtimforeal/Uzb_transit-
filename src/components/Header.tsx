@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Globe, Menu, Phone, X } from "lucide-react";
 import { href, localeMeta, locales, servicePageKeys, switchLocalePath, type Locale, type ServiceKey } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/pt";
-import { hasPhone, site } from "@/config/site";
+import { site } from "@/config/site";
 import { ContactLink } from "./ContactLink";
 import { Logo, WhatsAppIcon, serviceIcons } from "./icons";
 
@@ -79,27 +79,6 @@ export function Header({ locale, common, services }: Props) {
 
   return (
     <header className={`sticky top-0 z-40 bg-white transition-shadow ${scrolled ? "shadow-[0_1px_0_0_var(--color-line),0_8px_24px_-12px_rgba(10,26,51,0.18)]" : "shadow-[0_1px_0_0_var(--color-line)]"}`}>
-      {/* Utility bar (desktop) */}
-      <div className="hidden bg-navy-900 text-[0.8rem] text-navy-200 lg:block">
-        <div className="container-x flex h-9 items-center justify-between">
-          <p className="flex items-center gap-5">
-            <span>{common.trust[1]}</span>
-            <span className="h-3 w-px bg-white/15" />
-            <span>{site.address.street}, {site.address.postalCode} {site.address.city}</span>
-          </p>
-          <div className="flex items-center gap-5">
-            <ContactLink kind="phone" locale={locale} source="header_top" className="flex items-center gap-2 text-white hover:text-accent">
-              <Phone className="size-3.5" aria-hidden />
-              {hasPhone ? site.contact.phoneDisplay : common.labels.phone}
-            </ContactLink>
-            <ContactLink kind="whatsapp" locale={locale} source="header_top" message={common.whatsappMessage} className="flex items-center gap-2 text-white hover:text-whatsapp">
-              <WhatsAppIcon className="size-3.5" />
-              WhatsApp
-            </ContactLink>
-          </div>
-        </div>
-      </div>
-
       <div className="container-x flex h-[4.5rem] items-center justify-between gap-3 sm:gap-6">
         <Link href={href(locale, "home")} aria-label={`${site.brandName} — ${common.nav.home}`} className="shrink-0">
           <Logo />
