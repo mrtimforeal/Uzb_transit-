@@ -281,6 +281,7 @@ export const pt = {
         "Lojas de móveis",
         "Lojas de decoração e artigos para casa",
         "Lojas de materiais de construção",
+        "Empresas de construção",
         "Comércio a retalho",
         "Fornecedores comerciais",
       ],

@@ -279,6 +279,7 @@ export const en: Dictionary = {
         "Furniture stores",
         "Home furnishing stores",
         "Construction material stores",
+        "Construction companies",
         "Retail businesses",
         "Commercial suppliers",
       ],
