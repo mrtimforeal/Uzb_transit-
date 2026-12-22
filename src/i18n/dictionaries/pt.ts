@@ -154,12 +154,6 @@ export const pt = {
       list: ["Lisboa", "Amadora", "Odivelas", "Loures", "Oeiras", "Sintra", "Cascais", "Almada", "Seixal", "Vila Franca de Xira"],
       note: "Serviços fora desta área mediante pedido e disponibilidade.",
     },
-    b2b: {
-      eyebrow: "Para empresas",
-      title: "Parcerias com lojas e empresas de construção",
-      text: "Entrega e recolha de materiais e recolha de entulho.",
-      cta: "Estabelecer parceria",
-    },
     formSection: {
       eyebrow: "Orçamento",
       title: "Peça o seu orçamento",

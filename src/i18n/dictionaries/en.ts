@@ -152,12 +152,6 @@ export const en: Dictionary = {
       list: ["Lisbon", "Amadora", "Odivelas", "Loures", "Oeiras", "Sintra", "Cascais", "Almada", "Seixal", "Vila Franca de Xira"],
       note: "Jobs outside this area are available on request, subject to availability.",
     },
-    b2b: {
-      eyebrow: "For businesses",
-      title: "Partnerships with stores and construction companies",
-      text: "Delivery and collection of materials, and rubble removal.",
-      cta: "Become a partner",
-    },
     formSection: {
       eyebrow: "Quotation",
       title: "Request your quote",

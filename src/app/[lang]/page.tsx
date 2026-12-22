@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 import { site } from "@/config/site";
 import { ContactLink } from "@/components/ContactLink";
 import { WhatsAppIcon } from "@/components/icons";
-import { CheckList, Section, SectionHeading, SiteImage } from "@/components/ui";
+import { Section, SectionHeading, SiteImage } from "@/components/ui";
 import { WorkGallery } from "@/components/WorkGallery";
 import { galleries, work } from "@/config/images";
 import { FeatureList, QuoteSection, ServiceGrid } from "@/components/sections";
@@ -133,30 +133,12 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
       </Section>
 
       {/* OUR WORK */}
-      <Section>
+      <Section tone="mist">
         <SectionHeading eyebrow={c.gallery.eyebrow} title={c.gallery.title} lead={c.gallery.lead} />
         <div className="mt-10">
           <WorkGallery locale={lang} labels={c.gallery} photos={galleries.home} />
         </div>
       </Section>
-
-      {/* B2B */}
-      <section className="bg-mist">
-        <div className="container-x grid lg:grid-cols-2">
-          <div className="relative -mx-5 aspect-[16/10] sm:-mx-8 lg:mx-0 lg:aspect-auto">
-            <SiteImage name="b2b" alt={work.wardrobeAssembled.alt[lang]} />
-          </div>
-          <div className="py-16 lg:py-24 lg:pl-16">
-            <SectionHeading eyebrow={h.b2b.eyebrow} title={h.b2b.title} lead={h.b2b.text} />
-            <div className="mt-8">
-              <CheckList items={dict.servicePages.deliveries.audience} />
-            </div>
-            <Link href={href(lang, "deliveries")} className="btn-primary mt-10">
-              {h.b2b.cta} <ArrowRight className="size-5" aria-hidden />
-            </Link>
-          </div>
-        </div>
-      </section>
 
       {/* AREAS */}
       <Section>

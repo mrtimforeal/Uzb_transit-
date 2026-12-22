@@ -162,10 +162,6 @@ export function Header({ locale, common, services }: Props) {
             )}
           </div>
 
-          <ContactLink kind="quote" locale={locale} source="header" className="btn-primary hidden !min-h-11 !px-5 !text-[0.85rem] sm:inline-flex">
-            {common.cta.quote}
-          </ContactLink>
-
           <button
             type="button"
             className="flex size-11 items-center justify-center text-ink lg:hidden"

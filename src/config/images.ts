@@ -131,7 +131,6 @@ export const images = {
   hero: work.truckLoadStrapped,
   residential: work.boxesNumbered,
   why: work.sofaWrapping,
-  b2b: work.wardrobeAssembled,
   office: work.officeBoxes,
   deliveries: work.furnitureWrapped,
   waste: work.rubbleVan,
