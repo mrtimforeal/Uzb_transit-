@@ -88,7 +88,7 @@ const requiredByService: Record<ServiceValue, TextField[]> = {
 export type FormKind = "quote" | "contact";
 
 export function isRequired(field: TextField, service: string, kind: FormKind): boolean {
-  if (["name", "phone", "email", "description"].includes(field)) return true;
+  if (["name", "phone", "email"].includes(field)) return true;
   if (kind === "contact") return false;
   if (field === "service") return true;
   return isService(service) && requiredByService[service].includes(field);
