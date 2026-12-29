@@ -23,6 +23,7 @@ export const pageKeys = [
   "office",
   "deliveries",
   "waste",
+  "handyman",
   "about",
   "contact",
   "quote",
@@ -37,6 +38,7 @@ export const slugs: Record<Locale, Record<PageKey, string>> = {
     office: "mudancas-escritorios-empresas",
     deliveries: "entregas-lojas-empresas",
     waste: "recolha-entulho",
+    handyman: "handyman",
     about: "sobre-nos",
     contact: "contactos",
     quote: "pedir-orcamento",
@@ -48,6 +50,7 @@ export const slugs: Record<Locale, Record<PageKey, string>> = {
     office: "office-commercial-moving",
     deliveries: "retail-business-deliveries",
     waste: "construction-waste-removal",
+    handyman: "handyman-services",
     about: "about-us",
     contact: "contact",
     quote: "request-a-quote",
@@ -59,6 +62,7 @@ export const slugs: Record<Locale, Record<PageKey, string>> = {
     office: "ofisnyj-pereezd",
     deliveries: "dostavka-dlya-magazinov",
     waste: "vyvoz-stroitelnogo-musora",
+    handyman: "master-na-chas",
     about: "o-kompanii",
     contact: "kontakty",
     quote: "zapros-stoimosti",
@@ -66,7 +70,7 @@ export const slugs: Record<Locale, Record<PageKey, string>> = {
   },
 };
 
-export const servicePageKeys = ["residential", "office", "deliveries", "waste"] as const;
+export const servicePageKeys = ["residential", "office", "deliveries", "waste", "handyman"] as const;
 export type ServiceKey = (typeof servicePageKeys)[number];
 
 export function href(locale: Locale, page: PageKey, hash?: string): string {

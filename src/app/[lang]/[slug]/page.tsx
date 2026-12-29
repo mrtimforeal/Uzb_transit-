@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { isLocale, locales, pageFromSlug, pageKeys, slugs, type ServiceKey } from "@/i18n/config";
+import { isLocale, locales, pageFromSlug, pageKeys, servicePageKeys, slugs, type ServiceKey } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { pageMetadata } from "@/lib/seo";
 import { ServicePage } from "@/views/ServicePage";
@@ -23,8 +23,7 @@ async function resolve(params: PageProps<"/[lang]/[slug]">["params"]) {
   return { lang, page, dict: getDictionary(lang) };
 }
 
-const serviceKeys: ServiceKey[] = ["residential", "office", "deliveries", "waste"];
-const isServiceKey = (k: string): k is ServiceKey => (serviceKeys as string[]).includes(k);
+const isServiceKey = (k: string): k is ServiceKey => (servicePageKeys as readonly string[]).includes(k);
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/[slug]">): Promise<Metadata> {
   const r = await resolve(params);

@@ -1,5 +1,6 @@
 import "server-only";
 import sharp from "sharp";
+import { pt } from "@/i18n/dictionaries/pt";
 
 /**
  * Delivers every enquiry to the company by email through the Resend HTTPS API
@@ -71,9 +72,17 @@ const LABELS: Record<string, string> = {
   deliveryFrequency: "Frequência",
   wasteType: "Tipo de resíduos",
   wasteVolume: "Volume estimado",
+  jobType: "Tipo de trabalho",
   description: "Descrição",
   comments: "Comentários",
 };
+
+/** Select fields arrive as codes ("assembly"); show the Portuguese option text instead. */
+function displayValue(field: string, value: string): string {
+  const group = field === "liftDestination" ? "lift" : field;
+  const options = (pt.form.options as Record<string, Record<string, string>>)[group];
+  return options?.[value] ?? value;
+}
 
 function escapeHtml(s: string) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
@@ -115,14 +124,14 @@ export async function sendEnquiryEmail(record: EnquiryRecord, photos: UploadedPh
     throw new EmailError(`attachments too large (${total} bytes)`, "tooLarge");
   }
 
-  const entries = Object.entries(record.fields);
+  const entries = Object.entries(record.fields).map(([k, v]) => [k, displayValue(k, v)] as const);
   const rows = entries
     .map(([k, v]) => `<tr><th align="left" style="padding:6px 12px;background:#f3f5f8;vertical-align:top">${escapeHtml(LABELS[k] ?? k)}</th><td style="padding:6px 12px;white-space:pre-wrap">${escapeHtml(v)}</td></tr>`)
     .join("");
   const text = entries.map(([k, v]) => `${LABELS[k] ?? k}: ${v}`).join("\n");
 
   const kindLabel = record.kind === "quote" ? "Pedido de orçamento" : "Mensagem de contacto";
-  const service = record.fields.service ? ` — ${record.fields.service}` : "";
+  const service = record.fields.service ? ` — ${displayValue("service", record.fields.service)}` : "";
   const customerEmail = record.fields.email;
 
   const body = {

@@ -51,7 +51,7 @@ export const en: Dictionary = {
     notConfigured: "To be configured",
     footer: {
       tagline:
-        "Licensed goods transportation company based in Lisbon. Moving, deliveries and construction waste collection for private customers and businesses.",
+        "Licensed goods transportation company based in Lisbon. Moving, deliveries, construction waste collection and handyman services for private customers and businesses.",
       servicesTitle: "Services",
       companyTitle: "Company",
       contactTitle: "Contact",
@@ -96,6 +96,10 @@ export const en: Dictionary = {
       name: "Construction Waste Removal",
       short: "Collection and transport of rubble and waste from building and renovation work.",
     },
+    handyman: {
+      name: "Handyman Services",
+      short: "Furniture assembly, wall mounting and small repairs at home or in the office.",
+    },
   },
 
   home: {
@@ -132,7 +136,7 @@ export const en: Dictionary = {
     ],
     servicesSection: {
       eyebrow: "Services",
-      title: "Our transport services",
+      title: "Our services",
     },
     why: {
       eyebrow: "Why UZBETRANSIT",
@@ -370,6 +374,51 @@ export const en: Dictionary = {
         text: "Send us photos and the site location to receive a collection quote.",
       },
     },
+    handyman: {
+      meta: {
+        title: "Handyman in Lisbon | Furniture Assembly & Small Repairs",
+        description:
+          "Handyman service in Lisbon: furniture assembly and dismantling, mounting of shelves, pictures and TV brackets, and small repairs. Request a quote.",
+      },
+      eyebrow: "Home and office",
+      h1: "Handyman Services in Lisbon",
+      lead: "Assembly, wall mounting and small repairs in your home or office, with or without a move.",
+      cta: "Request a handyman",
+      imageAlt: "Kitchen unit assembled by the UZBETRANSIT team",
+      servicesTitle: "What we do",
+      services: [
+        { title: "Furniture assembly", text: "Assembly of wardrobes, beds, chests of drawers, bookcases and desks." },
+        { title: "Furniture dismantling", text: "Dismantling before a move and reassembly at the destination." },
+        { title: "Wall mounting", text: "Fitting of shelves, pictures, mirrors and TV brackets." },
+        { title: "Curtains and blinds", text: "Installation of curtain poles, tracks and interior blinds." },
+        { title: "Small repairs", text: "Adjustment of doors, drawers, hinges and handles." },
+      ],
+      benefitsTitle: "Advantages of our service",
+      benefits: [
+        { title: "Moving and assembly together", text: "The same company transports your furniture and leaves it assembled." },
+        { title: "Quote from photos", text: "Send photos of what you need for a faster assessment." },
+        { title: "Private and business", text: "Jobs in homes, offices and stores." },
+      ],
+      faqTitle: "Frequently asked questions",
+      faq: [
+        {
+          q: "Can I book assembly only, without a move?",
+          a: "Yes. The handyman service can be booked on its own or together with a move or delivery.",
+        },
+        {
+          q: "What should I include in my request?",
+          a: "The address, the type of job and, if possible, photos. For new furniture, please also tell us the brand and model.",
+        },
+        {
+          q: "The job I need is not on the list. Can I ask?",
+          a: "Yes. Describe the job in your request or on WhatsApp and we will confirm whether we can do it.",
+        },
+      ],
+      closing: {
+        title: "Need a hand at home or in the office?",
+        text: "Tell us what you need assembled, mounted or repaired and receive a quote.",
+      },
+    },
   },
 
   about: {
@@ -385,7 +434,7 @@ export const en: Dictionary = {
     paragraphs: [
       "UZBETRANSIT TRANSPORTES LDA is a transportation company based in Lisbon, with approximately 7 years of experience in the transportation sector.",
       "We provide transportation and moving solutions for private customers and businesses. Our professional team is committed to providing reliable, careful and efficient services.",
-      "Our activities include residential moving, office relocations, furniture deliveries, construction material transportation and construction waste collection.",
+      "Our activities include residential moving, office relocations, furniture deliveries, construction material transportation, construction waste collection and handyman services.",
       "We aim to build long-term relationships with our customers and business partners through professionalism, flexibility and quality of service.",
     ],
     valuesTitle: "Our values",
@@ -424,7 +473,7 @@ export const en: Dictionary = {
     meta: {
       title: "Request a Quote | Moving, Deliveries & Waste Collection",
       description:
-        "Request a quote from UZBETRANSIT for home moves, office moves, store deliveries or construction waste collection in Lisbon. You can attach photos.",
+        "Request a quote from UZBETRANSIT for home moves, office moves, store deliveries, construction waste collection or a handyman in Lisbon. You can attach photos.",
     },
     eyebrow: "Quotation",
     h1: "Request a quote",
@@ -500,6 +549,7 @@ export const en: Dictionary = {
       deliveryFrequency: "Frequency",
       wasteType: "Type of waste",
       wasteVolume: "Estimated volume",
+      jobType: "Type of job",
       description: "Job description",
       comments: "Additional comments",
       photos: "Photos",
@@ -509,6 +559,7 @@ export const en: Dictionary = {
     labelsByService: {
       deliveries: { collectionAddress: "Pickup location", deliveryAddress: "Delivery destination" },
       waste: { collectionAddress: "Site / collection location", floor: "Floor", lift: "Lift" },
+      handyman: { collectionAddress: "Service address", floor: "Floor", lift: "Lift" },
     },
     placeholders: {
       name: "e.g. Ana Silva",
@@ -530,6 +581,7 @@ export const en: Dictionary = {
         office: "Office / business move",
         deliveries: "Store and business deliveries",
         waste: "Construction waste collection",
+        handyman: "Handyman (assembly and repairs)",
         other: "Other transport",
       },
       propertyType: {
@@ -570,6 +622,12 @@ export const en: Dictionary = {
         renovation: "Renovation waste",
         demolition: "Demolition debris",
         mixed: "Mixed / other",
+      },
+      jobType: {
+        assembly: "Furniture assembly / dismantling",
+        mounting: "Wall mounting",
+        repairs: "Small repairs",
+        other: "Several / other",
       },
       wasteVolume: {
         xs: "Under 1 m³",

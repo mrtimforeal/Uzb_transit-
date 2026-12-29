@@ -1,6 +1,6 @@
 import Image from "next/image";
 import brand from "@/config/brand.json";
-import { Building2, HardHat, House, Truck, type LucideIcon } from "lucide-react";
+import { Building2, HardHat, House, Truck, Wrench, type LucideIcon } from "lucide-react";
 import type { ServiceKey } from "@/i18n/config";
 
 export function WhatsAppIcon({ className = "size-5" }: { className?: string }) {
@@ -16,6 +16,7 @@ export const serviceIcons: Record<ServiceKey, LucideIcon> = {
   office: Building2,
   deliveries: Truck,
   waste: HardHat,
+  handyman: Wrench,
 };
 
 /** Company logo (artwork in /public/brand, built by scripts/build-logo.mjs). */

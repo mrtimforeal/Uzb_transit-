@@ -4,7 +4,7 @@
  * server-only imports.
  */
 
-export const serviceValues = ["residential", "office", "deliveries", "waste", "other"] as const;
+export const serviceValues = ["residential", "office", "deliveries", "waste", "handyman", "other"] as const;
 export type ServiceValue = (typeof serviceValues)[number];
 
 export const optionValues = {
@@ -16,6 +16,7 @@ export const optionValues = {
   goodsType: ["furniture", "construction", "appliances", "retail", "other"],
   deliveryFrequency: ["once", "weekly", "regular"],
   wasteType: ["rubble", "renovation", "demolition", "mixed"],
+  jobType: ["assembly", "mounting", "repairs", "other"],
   wasteVolume: ["xs", "s", "m", "l", "unknown"],
 } as const;
 
@@ -42,6 +43,7 @@ export const textFields = [
   "deliveryFrequency",
   "wasteType",
   "wasteVolume",
+  "jobType",
   "description",
   "comments",
 ] as const;
@@ -74,6 +76,7 @@ export const serviceFields: Record<ServiceValue, TextField[]> = {
   ],
   deliveries: ["companyName", "collectionAddress", "deliveryAddress", "goodsType", "goodsQuantity", "deliveryFrequency"],
   waste: ["collectionAddress", "wasteType", "wasteVolume", "floor", "lift"],
+  handyman: ["collectionAddress", "jobType", "floor", "lift"],
   other: ["collectionAddress", "deliveryAddress", "floor", "lift"],
 };
 
@@ -82,6 +85,7 @@ const requiredByService: Record<ServiceValue, TextField[]> = {
   office: ["companyName", "collectionAddress", "deliveryAddress"],
   deliveries: ["collectionAddress", "deliveryAddress", "goodsType"],
   waste: ["collectionAddress", "wasteType", "wasteVolume"],
+  handyman: ["collectionAddress", "jobType"],
   other: ["collectionAddress"],
 };
 

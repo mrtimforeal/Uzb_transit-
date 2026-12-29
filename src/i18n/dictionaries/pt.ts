@@ -53,7 +53,7 @@ export const pt = {
     notConfigured: "A configurar",
     footer: {
       tagline:
-        "Empresa licenciada para o transporte de mercadorias, sediada em Lisboa. Mudanças, entregas e recolha de entulho para particulares e empresas.",
+        "Empresa licenciada para o transporte de mercadorias, sediada em Lisboa. Mudanças, entregas, recolha de entulho e serviços de handyman para particulares e empresas.",
       servicesTitle: "Serviços",
       companyTitle: "Empresa",
       contactTitle: "Contactos",
@@ -98,6 +98,10 @@ export const pt = {
       name: "Recolha de Entulho",
       short: "Recolha e transporte de entulho e resíduos de obras e remodelações.",
     },
+    handyman: {
+      name: "Serviços de Handyman",
+      short: "Montagem de móveis, fixações na parede e pequenas reparações em casa ou no escritório.",
+    },
   },
 
   home: {
@@ -134,7 +138,7 @@ export const pt = {
     ],
     servicesSection: {
       eyebrow: "Serviços",
-      title: "Os nossos serviços de transporte",
+      title: "Os nossos serviços",
     },
     why: {
       eyebrow: "Porquê a UZBETRANSIT",
@@ -372,6 +376,51 @@ export const pt = {
         text: "Envie-nos fotografias e a localização da obra para receber um orçamento de recolha.",
       },
     },
+    handyman: {
+      meta: {
+        title: "Handyman em Lisboa | Montagem de Móveis e Pequenas Reparações",
+        description:
+          "Serviço de handyman em Lisboa: montagem e desmontagem de móveis, fixação de prateleiras, quadros e suportes de TV e pequenas reparações. Peça orçamento.",
+      },
+      eyebrow: "Casa e escritório",
+      h1: "Serviços de Handyman em Lisboa",
+      lead: "Montagens, fixações e pequenas reparações em sua casa ou no seu escritório, com ou sem mudança.",
+      cta: "Pedir serviço de handyman",
+      imageAlt: "Móvel de cozinha montado pela equipa da UZBETRANSIT",
+      servicesTitle: "O que fazemos",
+      services: [
+        { title: "Montagem de móveis", text: "Montagem de roupeiros, camas, cómodas, estantes e secretárias." },
+        { title: "Desmontagem de móveis", text: "Desmontagem antes de uma mudança e nova montagem no destino." },
+        { title: "Fixações na parede", text: "Colocação de prateleiras, quadros, espelhos e suportes de TV." },
+        { title: "Cortinados e estores", text: "Instalação de varões, calhas e estores interiores." },
+        { title: "Pequenas reparações", text: "Ajuste de portas, gavetas, dobradiças e puxadores." },
+      ],
+      benefitsTitle: "Vantagens do nosso serviço",
+      benefits: [
+        { title: "Mudança e montagem juntas", text: "A mesma empresa transporta os móveis e deixa-os montados." },
+        { title: "Orçamento com fotografias", text: "Envie fotografias do que precisa para uma avaliação mais rápida." },
+        { title: "Particulares e empresas", text: "Trabalhos em casas, escritórios e lojas." },
+      ],
+      faqTitle: "Perguntas frequentes",
+      faq: [
+        {
+          q: "Posso pedir só a montagem, sem mudança?",
+          a: "Sim. O serviço de handyman pode ser pedido em separado ou em conjunto com uma mudança ou entrega.",
+        },
+        {
+          q: "O que devo indicar no pedido?",
+          a: "A morada, o tipo de trabalho e, se possível, fotografias. No caso de móveis novos, indique também a marca e o modelo.",
+        },
+        {
+          q: "O trabalho de que preciso não está na lista. Posso perguntar?",
+          a: "Sim. Descreva o trabalho no pedido ou por WhatsApp e confirmamos se o podemos fazer.",
+        },
+      ],
+      closing: {
+        title: "Precisa de ajuda em casa ou no escritório?",
+        text: "Diga-nos o que precisa de montar, fixar ou reparar e receba um orçamento.",
+      },
+    },
   },
 
   about: {
@@ -387,7 +436,7 @@ export const pt = {
     paragraphs: [
       "A UZBETRANSIT TRANSPORTES LDA é uma empresa de transportes sediada em Lisboa, com aproximadamente 7 anos de experiência no setor dos transportes.",
       "Disponibilizamos soluções de transporte e de mudanças para clientes particulares e empresas. A nossa equipa profissional está empenhada em prestar serviços fiáveis, cuidadosos e eficientes.",
-      "A nossa atividade inclui mudanças residenciais, mudanças de escritórios, entregas de móveis, transporte de materiais de construção e recolha de resíduos de construção.",
+      "A nossa atividade inclui mudanças residenciais, mudanças de escritórios, entregas de móveis, transporte de materiais de construção, recolha de resíduos de construção e serviços de handyman.",
       "Procuramos estabelecer relações duradouras com os nossos clientes e parceiros de negócio, assentes no profissionalismo, na flexibilidade e na qualidade do serviço.",
     ],
     valuesTitle: "Os nossos valores",
@@ -426,7 +475,7 @@ export const pt = {
     meta: {
       title: "Pedir Orçamento | Mudanças, Entregas e Recolha de Entulho",
       description:
-        "Peça um orçamento à UZBETRANSIT para mudanças residenciais, mudanças de escritórios, entregas para lojas ou recolha de entulho em Lisboa. Pode anexar fotografias.",
+        "Peça um orçamento à UZBETRANSIT para mudanças residenciais, mudanças de escritórios, entregas para lojas, recolha de entulho ou handyman em Lisboa. Pode anexar fotografias.",
     },
     eyebrow: "Orçamento",
     h1: "Pedir orçamento",
@@ -502,6 +551,7 @@ export const pt = {
       deliveryFrequency: "Frequência",
       wasteType: "Tipo de resíduos",
       wasteVolume: "Volume estimado",
+      jobType: "Tipo de trabalho",
       description: "Descrição do serviço",
       comments: "Comentários adicionais",
       photos: "Fotografias",
@@ -511,6 +561,7 @@ export const pt = {
     labelsByService: {
       deliveries: { collectionAddress: "Local de recolha", deliveryAddress: "Destino da entrega" },
       waste: { collectionAddress: "Local da obra / recolha", floor: "Andar", lift: "Elevador" },
+      handyman: { collectionAddress: "Morada do serviço", floor: "Andar", lift: "Elevador" },
     },
     placeholders: {
       name: "Ex.: Ana Silva",
@@ -532,6 +583,7 @@ export const pt = {
         office: "Mudança de escritório / empresa",
         deliveries: "Entregas para lojas e empresas",
         waste: "Recolha de entulho",
+        handyman: "Handyman (montagens e reparações)",
         other: "Outro transporte",
       },
       propertyType: {
@@ -572,6 +624,12 @@ export const pt = {
         renovation: "Resíduos de remodelação",
         demolition: "Restos de demolição",
         mixed: "Misto / outros",
+      },
+      jobType: {
+        assembly: "Montagem / desmontagem de móveis",
+        mounting: "Fixações na parede",
+        repairs: "Pequenas reparações",
+        other: "Vários / outro",
       },
       wasteVolume: {
         xs: "Menos de 1 m³",

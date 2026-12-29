@@ -44,13 +44,13 @@ const emptyValues = (service = ""): Values =>
     name: "", phone: "", email: "", service, collectionAddress: "", deliveryAddress: "", preferredDate: "",
     propertyType: "", propertySize: "", floor: "", lift: "", floorDestination: "", liftDestination: "",
     furnitureDetails: "", companyName: "", officeSize: "", equipmentDetails: "", goodsType: "", goodsQuantity: "",
-    deliveryFrequency: "", wasteType: "", wasteVolume: "", description: "", comments: "",
+    deliveryFrequency: "", wasteType: "", wasteVolume: "", jobType: "", description: "", comments: "",
   }) satisfies Values;
 
 const textareaFields: TextField[] = ["furnitureDetails", "equipmentDetails", "description", "comments"];
 const selectFields = Object.keys(optionValues) as (keyof typeof optionValues)[];
 /** Fields that sit side by side on larger screens. */
-const halfFields: TextField[] = ["propertyType", "propertySize", "floor", "lift", "floorDestination", "liftDestination", "companyName", "officeSize", "goodsType", "goodsQuantity", "deliveryFrequency", "wasteType", "wasteVolume"];
+const halfFields: TextField[] = ["propertyType", "propertySize", "floor", "lift", "floorDestination", "liftDestination", "companyName", "officeSize", "goodsType", "goodsQuantity", "deliveryFrequency", "wasteType", "wasteVolume", "jobType"];
 
 function todayIso() {
   const d = new Date();

@@ -134,6 +134,7 @@ export const images = {
   office: work.officeBoxes,
   deliveries: work.furnitureWrapped,
   waste: work.rubbleVan,
+  handyman: work.cabinetAssembled,
   about: work.wallUnitDismantling,
 } satisfies Record<string, SiteImageDef>;
 
@@ -141,10 +142,11 @@ export type ImageKey = keyof typeof images;
 
 /** Photo sets for the "our work" galleries. */
 export const galleries = {
-  home: ["truckFurniturePanels", "truckLoaded", "cabinetAssembled", "boxesLabelled", "rubbleBags", "furnitureStorage", "wardrobeSuitcases", "roomCleared", "onTheRoad"],
+  home: ["truckFurniturePanels", "truckLoaded", "wardrobeAssembled", "boxesLabelled", "rubbleBags", "furnitureStorage", "wardrobeSuitcases", "roomCleared", "onTheRoad"],
   residential: ["roomDismantled", "wardrobeSuitcases", "roomCleared"],
   office: ["boxesStacked", "boxesLabelled", "furnitureStorage"],
-  deliveries: ["truckLoaded", "cabinetAssembled", "wardrobeAssembled"],
+  deliveries: ["truckLoaded", "furnitureStorage", "wardrobeAssembled"],
   waste: ["rubbleBags", "roomDismantled"],
+  handyman: ["wardrobeAssembled", "wallUnitDismantling", "roomDismantled"],
   about: ["onTheRoad", "truckLoaded", "furnitureStorage"],
 } satisfies Record<string, WorkKey[]>;

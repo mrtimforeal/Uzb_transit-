@@ -8,6 +8,7 @@ const priority: Record<PageKey, number> = {
   office: 0.9,
   deliveries: 0.9,
   waste: 0.9,
+  handyman: 0.9,
   quote: 0.8,
   contact: 0.7,
   about: 0.6,

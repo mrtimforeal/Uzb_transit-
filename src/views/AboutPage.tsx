@@ -52,11 +52,11 @@ export function AboutPage({ locale, dict }: { locale: Locale; dict: Dictionary }
 
       <Section tone="mist">
         <SectionHeading title={a.activitiesTitle} />
-        <ul className="mt-10 grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-10 grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-5">
           {servicePageKeys.map((k) => {
             const Icon = serviceIcons[k];
             return (
-              <li key={k} className="bg-white">
+              <li key={k} className="bg-white sm:max-lg:last:odd:col-span-2">
                 <Link href={href(locale, k)} className="group block h-full p-7">
                   <Icon className="size-7 text-accent" aria-hidden />
                   <h3 className="mt-5 text-lg font-bold group-hover:text-accent">{dict.services[k].name}</h3>

@@ -81,13 +81,14 @@ export function ServiceGrid({ locale, dict, exclude }: { locale: Locale; dict: D
     office: "office",
     deliveries: "deliveries",
     waste: "waste",
+    handyman: "handyman",
   };
   return (
-    <ul className={`grid gap-px border border-line bg-line sm:grid-cols-2 ${keys.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+    <ul className={`grid gap-px border border-line bg-line sm:grid-cols-2 ${keys.length === 5 ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
       {keys.map((k) => {
         const Icon = serviceIcons[k];
         return (
-          <li key={k} className="bg-white">
+          <li key={k} className="bg-white sm:max-lg:last:odd:col-span-2">
             <Link href={href(locale, k)} className="group flex h-full flex-col">
               <div className="relative aspect-[3/2] overflow-hidden">
                 <SiteImage name={imageFor[k]} alt={dict.servicePages[k].imageAlt} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="transition-transform duration-500 group-hover:scale-[1.03]" />
