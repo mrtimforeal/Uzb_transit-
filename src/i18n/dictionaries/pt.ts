@@ -85,6 +85,7 @@ export const pt = {
     residential: {
       name: "Mudanças Residenciais",
       short: "Mudanças de apartamentos e moradias em Lisboa, com carga, transporte e descarga.",
+      price: "A partir de 30 €/h dentro de Lisboa",
     },
     office: {
       name: "Mudanças de Escritórios",
@@ -101,6 +102,7 @@ export const pt = {
     handyman: {
       name: "Serviços de Handyman",
       short: "Montagem de móveis, fixações na parede, tomadas, torneiras, pequenas pinturas e reparações.",
+      price: "35 €/h",
     },
   },
 

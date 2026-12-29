@@ -83,6 +83,7 @@ export const en: Dictionary = {
     residential: {
       name: "Residential Moving",
       short: "Apartment and house moves in Lisbon, including loading, transport and unloading.",
+      price: "From €30/h within Lisbon",
     },
     office: {
       name: "Office Moving",
@@ -99,6 +100,7 @@ export const en: Dictionary = {
     handyman: {
       name: "Handyman Services",
       short: "Furniture assembly, wall mounting, sockets, taps, small painting jobs and repairs.",
+      price: "€35/h",
     },
   },
 

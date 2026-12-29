@@ -14,6 +14,7 @@ const FORM_ID = "orcamento";
 export function ServicePage({ locale, dict, service }: { locale: Locale; dict: Dictionary; service: ServiceKey }) {
   const p = dict.servicePages[service];
   const c = dict.common;
+  const info = dict.services[service];
   const crumbs = [
     { label: c.breadcrumbHome, href: href(locale, "home") },
     { label: c.nav.services },
@@ -38,6 +39,7 @@ export function ServicePage({ locale, dict, service }: { locale: Locale; dict: D
         eyebrow={p.eyebrow}
         title={p.h1}
         lead={p.lead}
+        price={"price" in info ? info.price : undefined}
         image={service}
         imageAlt={p.imageAlt}
         crumbs={crumbs}

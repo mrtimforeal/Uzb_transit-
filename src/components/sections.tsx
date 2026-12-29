@@ -16,6 +16,7 @@ export function PageHero({
   eyebrow,
   title,
   lead,
+  price,
   image,
   imageAlt,
   crumbs,
@@ -28,6 +29,7 @@ export function PageHero({
   eyebrow: string;
   title: string;
   lead: string;
+  price?: string;
   image?: ImageKey;
   imageAlt?: string;
   crumbs: { label: string; href?: string }[];
@@ -43,6 +45,7 @@ export function PageHero({
           <p className="eyebrow mt-8">{eyebrow}</p>
           <h1 className="mt-4 text-[2.3rem] leading-[1.05] font-extrabold sm:text-5xl lg:text-[3.4rem]">{title}</h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-200">{lead}</p>
+          {price && <p className="mt-6 inline-block border-l-4 border-accent bg-white/10 px-4 py-2.5 text-xl font-bold">{price}</p>}
           {primaryLabel && (
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               {primaryHref ? (
@@ -87,6 +90,7 @@ export function ServiceGrid({ locale, dict, exclude }: { locale: Locale; dict: D
     <ul className={`grid gap-px border border-line bg-line sm:grid-cols-2 ${keys.length === 5 ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
       {keys.map((k) => {
         const Icon = serviceIcons[k];
+        const s = dict.services[k];
         return (
           <li key={k} className="bg-white sm:max-lg:last:odd:col-span-2">
             <Link href={href(locale, k)} className="group flex h-full flex-col">
@@ -97,6 +101,7 @@ export function ServiceGrid({ locale, dict, exclude }: { locale: Locale; dict: D
                 <Icon className="size-6 text-accent" aria-hidden />
                 <h3 className="mt-4 text-xl font-bold group-hover:text-accent">{dict.services[k].name}</h3>
                 <p className="mt-2 flex-1 text-[0.95rem] leading-relaxed text-muted">{dict.services[k].short}</p>
+                {"price" in s && <p className="mt-4 font-bold text-ink">{s.price}</p>}
                 <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-ink">
                   {dict.common.cta.learnMore}
                   <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden />
