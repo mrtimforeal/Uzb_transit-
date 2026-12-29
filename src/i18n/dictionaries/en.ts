@@ -564,7 +564,7 @@ export const en: Dictionary = {
     labelsByService: {
       deliveries: { collectionAddress: "Pickup location", deliveryAddress: "Delivery destination" },
       waste: { collectionAddress: "Site / collection location", floor: "Floor", lift: "Lift" },
-      handyman: { collectionAddress: "Service address", floor: "Floor", lift: "Lift" },
+      handyman: { collectionAddress: "Service address", floor: "Floor" },
     },
     placeholders: {
       name: "e.g. Ana Silva",

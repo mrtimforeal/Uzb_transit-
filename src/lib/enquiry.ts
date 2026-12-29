@@ -76,7 +76,7 @@ export const serviceFields: Record<ServiceValue, TextField[]> = {
   ],
   deliveries: ["companyName", "collectionAddress", "deliveryAddress", "goodsType", "goodsQuantity", "deliveryFrequency"],
   waste: ["collectionAddress", "wasteType", "wasteVolume", "floor", "lift"],
-  handyman: ["collectionAddress", "jobType", "floor", "lift"],
+  handyman: ["collectionAddress", "jobType", "floor"],
   other: ["collectionAddress", "deliveryAddress", "floor", "lift"],
 };
 

@@ -566,7 +566,7 @@ export const pt = {
     labelsByService: {
       deliveries: { collectionAddress: "Local de recolha", deliveryAddress: "Destino da entrega" },
       waste: { collectionAddress: "Local da obra / recolha", floor: "Andar", lift: "Elevador" },
-      handyman: { collectionAddress: "Morada do serviço", floor: "Andar", lift: "Elevador" },
+      handyman: { collectionAddress: "Morada do serviço", floor: "Andar" },
     },
     placeholders: {
       name: "Ex.: Ana Silva",

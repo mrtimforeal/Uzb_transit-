@@ -564,7 +564,7 @@ export const ru: Dictionary = {
     labelsByService: {
       deliveries: { collectionAddress: "Место забора груза", deliveryAddress: "Место доставки" },
       waste: { collectionAddress: "Адрес объекта / вывоза", floor: "Этаж", lift: "Лифт" },
-      handyman: { collectionAddress: "Адрес выполнения работ", floor: "Этаж", lift: "Лифт" },
+      handyman: { collectionAddress: "Адрес выполнения работ", floor: "Этаж" },
     },
     placeholders: {
       name: "Например: Анна Иванова",
