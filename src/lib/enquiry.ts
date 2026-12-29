@@ -16,7 +16,7 @@ export const optionValues = {
   goodsType: ["furniture", "construction", "appliances", "retail", "other"],
   deliveryFrequency: ["once", "weekly", "regular"],
   wasteType: ["rubble", "renovation", "demolition", "mixed"],
-  jobType: ["assembly", "mounting", "repairs", "other"],
+  jobType: ["assembly", "mounting", "repairs", "replacement", "painting", "other"],
   wasteVolume: ["xs", "s", "m", "l", "unknown"],
 } as const;
 

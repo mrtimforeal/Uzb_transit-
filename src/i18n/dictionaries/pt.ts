@@ -100,7 +100,7 @@ export const pt = {
     },
     handyman: {
       name: "Serviços de Handyman",
-      short: "Montagem de móveis, fixações na parede e pequenas reparações em casa ou no escritório.",
+      short: "Montagem de móveis, fixações na parede, tomadas, torneiras, pequenas pinturas e reparações.",
     },
   },
 
@@ -380,11 +380,11 @@ export const pt = {
       meta: {
         title: "Handyman em Lisboa | Montagem de Móveis e Pequenas Reparações",
         description:
-          "Serviço de handyman em Lisboa: montagem e desmontagem de móveis, fixação de prateleiras, quadros e suportes de TV e pequenas reparações. Peça orçamento.",
+          "Serviço de handyman em Lisboa: montagem e desmontagem de móveis, fixação de prateleiras, quadros e suportes de TV, troca de tomadas e torneiras e pequenas pinturas. Peça orçamento.",
       },
       eyebrow: "Casa e escritório",
       h1: "Serviços de Handyman em Lisboa",
-      lead: "Montagens, fixações e pequenas reparações em sua casa ou no seu escritório, com ou sem mudança.",
+      lead: "Montagens, fixações, pequenas pinturas e reparações em sua casa ou no seu escritório, com ou sem mudança.",
       cta: "Pedir serviço de handyman",
       imageAlt: "Móvel de cozinha montado pela equipa da UZBETRANSIT",
       servicesTitle: "O que fazemos",
@@ -394,6 +394,9 @@ export const pt = {
         { title: "Fixações na parede", text: "Colocação de prateleiras, quadros, espelhos e suportes de TV." },
         { title: "Cortinados e estores", text: "Instalação de varões, calhas e estores interiores." },
         { title: "Pequenas reparações", text: "Ajuste de portas, gavetas, dobradiças e puxadores." },
+        { title: "Substituição de tomadas", text: "Troca de tomadas e interruptores danificados ou antigos." },
+        { title: "Substituição de torneiras", text: "Troca de torneiras na cozinha e na casa de banho." },
+        { title: "Pequenas pinturas", text: "Pintura de paredes, retoques e pequenas áreas." },
       ],
       benefitsTitle: "Vantagens do nosso serviço",
       benefits: [
@@ -418,7 +421,7 @@ export const pt = {
       ],
       closing: {
         title: "Precisa de ajuda em casa ou no escritório?",
-        text: "Diga-nos o que precisa de montar, fixar ou reparar e receba um orçamento.",
+        text: "Diga-nos o que precisa de montar, fixar, substituir ou pintar e receba um orçamento.",
       },
     },
   },
@@ -629,6 +632,8 @@ export const pt = {
         assembly: "Montagem / desmontagem de móveis",
         mounting: "Fixações na parede",
         repairs: "Pequenas reparações",
+        replacement: "Substituição de tomadas / torneiras",
+        painting: "Pequenas pinturas",
         other: "Vários / outro",
       },
       wasteVolume: {

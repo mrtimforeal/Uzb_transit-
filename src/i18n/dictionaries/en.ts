@@ -98,7 +98,7 @@ export const en: Dictionary = {
     },
     handyman: {
       name: "Handyman Services",
-      short: "Furniture assembly, wall mounting and small repairs at home or in the office.",
+      short: "Furniture assembly, wall mounting, sockets, taps, small painting jobs and repairs.",
     },
   },
 
@@ -378,11 +378,11 @@ export const en: Dictionary = {
       meta: {
         title: "Handyman in Lisbon | Furniture Assembly & Small Repairs",
         description:
-          "Handyman service in Lisbon: furniture assembly and dismantling, mounting of shelves, pictures and TV brackets, and small repairs. Request a quote.",
+          "Handyman service in Lisbon: furniture assembly and dismantling, mounting of shelves, pictures and TV brackets, socket and tap replacement and small painting jobs. Request a quote.",
       },
       eyebrow: "Home and office",
       h1: "Handyman Services in Lisbon",
-      lead: "Assembly, wall mounting and small repairs in your home or office, with or without a move.",
+      lead: "Assembly, wall mounting, small painting jobs and repairs in your home or office, with or without a move.",
       cta: "Request a handyman",
       imageAlt: "Kitchen unit assembled by the UZBETRANSIT team",
       servicesTitle: "What we do",
@@ -392,6 +392,9 @@ export const en: Dictionary = {
         { title: "Wall mounting", text: "Fitting of shelves, pictures, mirrors and TV brackets." },
         { title: "Curtains and blinds", text: "Installation of curtain poles, tracks and interior blinds." },
         { title: "Small repairs", text: "Adjustment of doors, drawers, hinges and handles." },
+        { title: "Socket replacement", text: "Replacement of damaged or old sockets and switches." },
+        { title: "Tap replacement", text: "Replacement of kitchen and bathroom taps." },
+        { title: "Small painting jobs", text: "Painting of walls, touch-ups and small areas." },
       ],
       benefitsTitle: "Advantages of our service",
       benefits: [
@@ -416,7 +419,7 @@ export const en: Dictionary = {
       ],
       closing: {
         title: "Need a hand at home or in the office?",
-        text: "Tell us what you need assembled, mounted or repaired and receive a quote.",
+        text: "Tell us what you need assembled, mounted, replaced or painted and receive a quote.",
       },
     },
   },
@@ -627,6 +630,8 @@ export const en: Dictionary = {
         assembly: "Furniture assembly / dismantling",
         mounting: "Wall mounting",
         repairs: "Small repairs",
+        replacement: "Socket / tap replacement",
+        painting: "Small painting jobs",
         other: "Several / other",
       },
       wasteVolume: {
