@@ -93,10 +93,12 @@ export const en: Dictionary = {
     deliveries: {
       name: "Retail & Business Deliveries",
       short: "Furniture and construction material deliveries for stores, suppliers and end customers.",
+      price: "€70 per delivery in Lisbon",
     },
     waste: {
       name: "Construction Waste Removal",
       short: "Collection and transport of rubble and waste from building and renovation work.",
+      price: "From €150 within Lisbon",
     },
     handyman: {
       name: "Handyman Services",

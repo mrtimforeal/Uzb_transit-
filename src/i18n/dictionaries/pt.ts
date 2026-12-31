@@ -95,10 +95,12 @@ export const pt = {
     deliveries: {
       name: "Entregas para Lojas e Empresas",
       short: "Entregas de móveis e materiais de construção para lojas, fornecedores e clientes finais.",
+      price: "70 € por entrega em Lisboa",
     },
     waste: {
       name: "Recolha de Entulho",
       short: "Recolha e transporte de entulho e resíduos de obras e remodelações.",
+      price: "A partir de 150 € dentro de Lisboa",
     },
     handyman: {
       name: "Serviços de Handyman",
