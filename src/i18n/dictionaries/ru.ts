@@ -2,6 +2,7 @@ import type { Dictionary } from "./pt";
 
 export const ru: Dictionary = {
   common: {
+    vatShort: "+ НДС (23%)",
     skipToContent: "Перейти к содержанию",
     nav: {
       home: "Главная",
@@ -83,7 +84,7 @@ export const ru: Dictionary = {
     residential: {
       name: "Квартирные переезды",
       short: "Переезды квартир и домов в Лиссабоне: погрузка, перевозка и разгрузка.",
-      price: "От 35 €/ч в пределах Лиссабона + НДС (23%)",
+      price: "От 35 €/ч в пределах Лиссабона",
     },
     office: {
       name: "Офисные переезды",
@@ -100,7 +101,7 @@ export const ru: Dictionary = {
     handyman: {
       name: "Мастер на час",
       short: "Сборка мебели, крепление на стену, розетки, смесители, небольшая покраска и ремонт.",
-      price: "35 €/ч + НДС (23%)",
+      price: "35 €/ч",
     },
   },
 
@@ -191,7 +192,6 @@ export const ru: Dictionary = {
         ],
         outsideLabel: "За пределами Лиссабона",
         outsidePrice: "0,80 €/км + платные дороги",
-        vatShort: "+ НДС (23%)",
         vatNote: "К указанным ценам добавляется НДС (IVA) 23%.",
       },
       servicesTitle: "Что входит в услугу",

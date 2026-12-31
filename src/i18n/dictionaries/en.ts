@@ -2,6 +2,7 @@ import type { Dictionary } from "./pt";
 
 export const en: Dictionary = {
   common: {
+    vatShort: "+ VAT (23%)",
     skipToContent: "Skip to content",
     nav: {
       home: "Home",
@@ -83,7 +84,7 @@ export const en: Dictionary = {
     residential: {
       name: "Residential Moving",
       short: "Apartment and house moves in Lisbon, including loading, transport and unloading.",
-      price: "From €35/h within Lisbon + VAT (23%)",
+      price: "From €35/h within Lisbon",
     },
     office: {
       name: "Office Moving",
@@ -100,7 +101,7 @@ export const en: Dictionary = {
     handyman: {
       name: "Handyman Services",
       short: "Furniture assembly, wall mounting, sockets, taps, small painting jobs and repairs.",
-      price: "€35/h + VAT (23%)",
+      price: "€35/h",
     },
   },
 
@@ -191,7 +192,6 @@ export const en: Dictionary = {
         ],
         outsideLabel: "Outside Lisbon",
         outsidePrice: "€0.80/km + tolls",
-        vatShort: "+ VAT (23%)",
         vatNote: "VAT at 23% is added to the prices shown.",
       },
       servicesTitle: "What the service includes",

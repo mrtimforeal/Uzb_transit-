@@ -4,6 +4,7 @@
  */
 export const pt = {
   common: {
+    vatShort: "+ IVA (23%)",
     skipToContent: "Saltar para o conteúdo",
     nav: {
       home: "Início",
@@ -85,7 +86,7 @@ export const pt = {
     residential: {
       name: "Mudanças Residenciais",
       short: "Mudanças de apartamentos e moradias em Lisboa, com carga, transporte e descarga.",
-      price: "A partir de 35 €/h dentro de Lisboa + IVA (23%)",
+      price: "A partir de 35 €/h dentro de Lisboa",
     },
     office: {
       name: "Mudanças de Escritórios",
@@ -102,7 +103,7 @@ export const pt = {
     handyman: {
       name: "Serviços de Handyman",
       short: "Montagem de móveis, fixações na parede, tomadas, torneiras, pequenas pinturas e reparações.",
-      price: "35 €/h + IVA (23%)",
+      price: "35 €/h",
     },
   },
 
@@ -193,7 +194,6 @@ export const pt = {
         ],
         outsideLabel: "Fora de Lisboa",
         outsidePrice: "0,80 €/km + portagens",
-        vatShort: "+ IVA (23%)",
         vatNote: "Aos valores apresentados acresce o IVA à taxa de 23%.",
       },
       servicesTitle: "O que inclui o serviço",
