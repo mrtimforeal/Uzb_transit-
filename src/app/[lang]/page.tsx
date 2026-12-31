@@ -11,7 +11,7 @@ import { WhatsAppIcon } from "@/components/icons";
 import { Section, SectionHeading, SiteImage } from "@/components/ui";
 import { WorkGallery } from "@/components/WorkGallery";
 import { galleries, work } from "@/config/images";
-import { FeatureList, QuoteSection, ServiceGrid } from "@/components/sections";
+import { FeatureList, PricingSection, QuoteSection, ServiceGrid } from "@/components/sections";
 import { BusinessHours, ContactDetails } from "@/components/ContactDetails";
 import { MapEmbed } from "@/components/MapEmbed";
 
@@ -110,6 +110,9 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
           <ServiceGrid locale={lang} dict={dict} />
         </div>
       </Section>
+
+      {/* PRICES */}
+      <PricingSection dict={dict} />
 
       {/* WHY US */}
       <Section tone="navy">

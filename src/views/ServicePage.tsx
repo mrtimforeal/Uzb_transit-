@@ -3,7 +3,7 @@ import { href, type Locale, type ServiceKey } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/pt";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { CheckList, JsonLd, Section, SectionHeading, SiteImage } from "@/components/ui";
-import { CtaBand, Faq, FeatureList, PageHero, QuoteSection, ServiceGrid } from "@/components/sections";
+import { CtaBand, Faq, FeatureList, PageHero, PricingSection, QuoteSection, ServiceGrid } from "@/components/sections";
 import { ServiceTracker } from "@/components/ServiceTracker";
 import { ContactLink } from "@/components/ContactLink";
 import { WorkGallery } from "@/components/WorkGallery";
@@ -63,26 +63,7 @@ export function ServicePage({ locale, dict, service }: { locale: Locale; dict: D
         </section>
       )}
 
-      {"pricing" in p && (
-        <Section tone="mist">
-          <SectionHeading title={p.pricing.title} />
-          <ul className="mt-10 grid gap-px border border-line bg-line lg:grid-cols-3">
-            {p.pricing.plans.map((plan) => (
-              <li key={plan.name} className="bg-white p-7">
-                <h3 className="text-lg font-bold">{plan.name}</h3>
-                <p className="mt-3 font-display text-4xl font-extrabold text-accent">{plan.price}</p>
-                <p className="mt-1 text-[8pt] text-muted">{c.vatShort}</p>
-                <p className="mt-4 font-medium">{plan.includes}</p>
-                <p className="mt-1 text-muted">{plan.minimum}</p>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-6 border-l-4 border-accent bg-white px-5 py-4 text-lg">
-            {p.pricing.outsideLabel}: <strong>{p.pricing.outsidePrice}</strong>
-          </p>
-          <p className="mt-3 text-[8pt] text-muted">{p.pricing.vatNote}</p>
-        </Section>
-      )}
+      {"pricing" in p && <PricingSection dict={dict} tone="mist" />}
 
       <Section>
         <SectionHeading title={p.servicesTitle} />

@@ -7,7 +7,7 @@ import type { ServiceValue } from "@/lib/enquiry";
 import { ContactLink } from "./ContactLink";
 import { EnquiryForm } from "./EnquiryForm";
 import { WhatsAppIcon, serviceIcons } from "./icons";
-import { Breadcrumbs, SectionHeading, SiteImage } from "./ui";
+import { Breadcrumbs, Section, SectionHeading, SiteImage } from "./ui";
 
 /** Navy hero used on inner pages, with breadcrumbs and conversion CTAs. */
 export function PageHero({
@@ -112,6 +112,31 @@ export function ServiceGrid({ locale, dict, exclude }: { locale: Locale; dict: D
         );
       })}
     </ul>
+  );
+}
+
+/** Moving prices, shown on the home page and on the residential moving page. */
+export function PricingSection({ dict, tone = "white" }: { dict: Dictionary; tone?: "white" | "mist" }) {
+  const p = dict.servicePages.residential.pricing;
+  return (
+    <Section tone={tone}>
+      <SectionHeading title={p.title} />
+      <ul className="mt-10 grid gap-px border border-line bg-line lg:grid-cols-3">
+        {p.plans.map((plan) => (
+          <li key={plan.name} className="bg-white p-7">
+            <h3 className="text-lg font-bold">{plan.name}</h3>
+            <p className="mt-3 font-display text-4xl font-extrabold text-accent">{plan.price}</p>
+            <p className="mt-1 text-[8pt] text-muted">{dict.common.vatShort}</p>
+            <p className="mt-4 font-medium">{plan.includes}</p>
+            <p className="mt-1 text-muted">{plan.minimum}</p>
+          </li>
+        ))}
+      </ul>
+      <p className={`mt-6 border-l-4 border-accent px-5 py-4 text-lg ${tone === "mist" ? "bg-white" : "bg-mist"}`}>
+        {p.outsideLabel}: <strong>{p.outsidePrice}</strong>
+      </p>
+      <p className="mt-3 text-[8pt] text-muted">{p.vatNote}</p>
+    </Section>
   );
 }
 
