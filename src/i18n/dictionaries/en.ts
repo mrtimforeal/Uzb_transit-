@@ -83,7 +83,7 @@ export const en: Dictionary = {
     residential: {
       name: "Residential Moving",
       short: "Apartment and house moves in Lisbon, including loading, transport and unloading.",
-      price: "From €35/h within Lisbon",
+      price: "From €35/h within Lisbon + VAT (23%)",
     },
     office: {
       name: "Office Moving",
@@ -100,7 +100,7 @@ export const en: Dictionary = {
     handyman: {
       name: "Handyman Services",
       short: "Furniture assembly, wall mounting, sockets, taps, small painting jobs and repairs.",
-      price: "€35/h",
+      price: "€35/h + VAT (23%)",
     },
   },
 
@@ -191,6 +191,8 @@ export const en: Dictionary = {
         ],
         outsideLabel: "Outside Lisbon",
         outsidePrice: "€0.80/km + tolls",
+        vatShort: "+ VAT (23%)",
+        vatNote: "VAT at 23% is added to the prices shown.",
       },
       servicesTitle: "What the service includes",
       services: [

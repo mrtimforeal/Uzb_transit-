@@ -71,6 +71,7 @@ export function ServicePage({ locale, dict, service }: { locale: Locale; dict: D
               <li key={plan.name} className="bg-white p-7">
                 <h3 className="text-lg font-bold">{plan.name}</h3>
                 <p className="mt-3 font-display text-4xl font-extrabold text-accent">{plan.price}</p>
+                <p className="mt-1 text-sm font-semibold text-muted">{p.pricing.vatShort}</p>
                 <p className="mt-4 font-medium">{plan.includes}</p>
                 <p className="mt-1 text-muted">{plan.minimum}</p>
               </li>
@@ -79,6 +80,7 @@ export function ServicePage({ locale, dict, service }: { locale: Locale; dict: D
           <p className="mt-6 border-l-4 border-accent bg-white px-5 py-4 text-lg">
             {p.pricing.outsideLabel}: <strong>{p.pricing.outsidePrice}</strong>
           </p>
+          <p className="mt-4 font-semibold">{p.pricing.vatNote}</p>
         </Section>
       )}
 
