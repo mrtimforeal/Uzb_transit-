@@ -118,6 +118,7 @@ export const pt = {
       title: "Transportes, Mudanças e Serviços de Logística em Lisboa",
       subtitle:
         "Há cerca de 7 anos a garantir serviços de transporte profissionais, mudanças residenciais e empresariais, entregas e recolha de resíduos de construção.",
+      price: "A partir de 35 €/h",
       primary: "Pedir orçamento",
       secondary: "Contactar via WhatsApp",
       imageAlt: "Móvel embalado e preso com cintas dentro do camião da UZBETRANSIT",

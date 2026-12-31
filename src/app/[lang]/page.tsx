@@ -47,6 +47,9 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
             <p className="eyebrow">{h.hero.eyebrow}</p>
             <h1 className="mt-5 text-[2.45rem] leading-[1.04] font-extrabold sm:text-[3.4rem] lg:text-[3.9rem]">{h.hero.title}</h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-200 sm:text-xl">{h.hero.subtitle}</p>
+            <p className="mt-7 inline-block border-l-4 border-accent bg-white/10 px-4 py-2.5 text-2xl font-bold">
+              {h.hero.price} <span className="text-[8pt] font-normal whitespace-nowrap">{c.vatShort}</span>
+            </p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
               <ContactLink kind="quote" locale={lang} source="hero" className="btn-primary sm:!min-h-14 sm:!px-8">
                 {h.hero.primary}

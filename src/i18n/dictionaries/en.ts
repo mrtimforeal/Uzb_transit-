@@ -116,6 +116,7 @@ export const en: Dictionary = {
       title: "Transport, Moving and Logistics Services in Lisbon",
       subtitle:
         "For about 7 years, providing professional transport services, residential and business moves, deliveries and construction waste collection.",
+      price: "From €35/h",
       primary: "Request a quote",
       secondary: "Contact us on WhatsApp",
       imageAlt: "Wrapped furniture strapped inside a UZBETRANSIT truck",
