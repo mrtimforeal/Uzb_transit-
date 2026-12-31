@@ -85,7 +85,7 @@ export const pt = {
     residential: {
       name: "Mudanças Residenciais",
       short: "Mudanças de apartamentos e moradias em Lisboa, com carga, transporte e descarga.",
-      price: "A partir de 30 €/h dentro de Lisboa",
+      price: "A partir de 35 €/h dentro de Lisboa",
     },
     office: {
       name: "Mudanças de Escritórios",
@@ -184,6 +184,16 @@ export const pt = {
       lead: "Mudar de casa não tem de ser complicado. Tratamos do transporte dos seus móveis e pertences com cuidado, organização e horários flexíveis.",
       cta: "Pedir orçamento para mudança",
       imageAlt: "Caixas de mudança numeradas e empilhadas, prontas para o transporte",
+      pricing: {
+        title: "Preços das mudanças",
+        plans: [
+          { name: "Mudança simples", price: "35 €/h", includes: "Carrinha e motorista", minimum: "Serviço mínimo: 2 horas" },
+          { name: "Serviço comum", price: "45 €/h", includes: "Carrinha e 2 trabalhadores", minimum: "Serviço mínimo: 2 horas" },
+          { name: "Serviço com 3 trabalhadores", price: "60 €/h", includes: "Carrinha e 3 trabalhadores", minimum: "Serviço mínimo: 3 horas" },
+        ],
+        outsideLabel: "Fora de Lisboa",
+        outsidePrice: "0,80 €/km + portagens",
+      },
       servicesTitle: "O que inclui o serviço",
       services: [
         { title: "Mudanças de apartamentos e moradias", text: "Mudanças completas ou parciais, dentro de Lisboa ou para os arredores." },
@@ -203,7 +213,7 @@ export const pt = {
       faq: [
         {
           q: "Como é calculado o orçamento de uma mudança?",
-          a: "O orçamento depende do volume a transportar, da distância, dos andares e da existência de elevador. Quanto mais detalhes e fotografias nos enviar, mais rigorosa será a proposta.",
+          a: "O preço é por hora e depende do número de trabalhadores; fora de Lisboa acrescem os quilómetros e as portagens. A duração depende do volume a transportar, da distância, dos andares e da existência de elevador. Quanto mais detalhes e fotografias nos enviar, mais rigorosa será a proposta.",
         },
         {
           q: "Com quanta antecedência devo marcar a mudança?",

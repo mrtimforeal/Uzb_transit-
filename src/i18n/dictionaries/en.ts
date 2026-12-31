@@ -83,7 +83,7 @@ export const en: Dictionary = {
     residential: {
       name: "Residential Moving",
       short: "Apartment and house moves in Lisbon, including loading, transport and unloading.",
-      price: "From €30/h within Lisbon",
+      price: "From €35/h within Lisbon",
     },
     office: {
       name: "Office Moving",
@@ -182,6 +182,16 @@ export const en: Dictionary = {
       lead: "Moving home doesn't have to be complicated. We transport your furniture and belongings with care, organisation and flexible scheduling.",
       cta: "Request a moving quote",
       imageAlt: "Numbered moving boxes stacked and ready for transport",
+      pricing: {
+        title: "Moving prices",
+        plans: [
+          { name: "Simple move", price: "€35/h", includes: "Van and driver", minimum: "Minimum booking: 2 hours" },
+          { name: "Standard service", price: "€45/h", includes: "Van and 2 workers", minimum: "Minimum booking: 2 hours" },
+          { name: "Service with 3 workers", price: "€60/h", includes: "Van and 3 workers", minimum: "Minimum booking: 3 hours" },
+        ],
+        outsideLabel: "Outside Lisbon",
+        outsidePrice: "€0.80/km + tolls",
+      },
       servicesTitle: "What the service includes",
       services: [
         { title: "Apartment and house moves", text: "Full or partial moves within Lisbon or to the surrounding area." },
@@ -201,7 +211,7 @@ export const en: Dictionary = {
       faq: [
         {
           q: "How is a moving quote calculated?",
-          a: "It depends on the volume, the distance, the floors involved and whether there is a lift. The more details and photos you send, the more accurate the quote.",
+          a: "The price is hourly and depends on the number of workers; outside Lisbon, mileage and tolls are added. The time needed depends on the volume, the distance, the floors involved and whether there is a lift. The more details and photos you send, the more accurate the quote.",
         },
         {
           q: "How far in advance should I book?",

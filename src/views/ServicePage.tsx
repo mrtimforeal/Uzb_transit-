@@ -63,6 +63,25 @@ export function ServicePage({ locale, dict, service }: { locale: Locale; dict: D
         </section>
       )}
 
+      {"pricing" in p && (
+        <Section tone="mist">
+          <SectionHeading title={p.pricing.title} />
+          <ul className="mt-10 grid gap-px border border-line bg-line lg:grid-cols-3">
+            {p.pricing.plans.map((plan) => (
+              <li key={plan.name} className="bg-white p-7">
+                <h3 className="text-lg font-bold">{plan.name}</h3>
+                <p className="mt-3 font-display text-4xl font-extrabold text-accent">{plan.price}</p>
+                <p className="mt-4 font-medium">{plan.includes}</p>
+                <p className="mt-1 text-muted">{plan.minimum}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 border-l-4 border-accent bg-white px-5 py-4 text-lg">
+            {p.pricing.outsideLabel}: <strong>{p.pricing.outsidePrice}</strong>
+          </p>
+        </Section>
+      )}
+
       <Section>
         <SectionHeading title={p.servicesTitle} />
         <div className="mt-12">
